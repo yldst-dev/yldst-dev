@@ -1,6 +1,79 @@
-대전에서 개발합니다. 텔레그램 봇, LLM을 붙인 생산성 도구, 마인크래프트 서버 플러그인을 주로 만듭니다.
+<div align="center">
 
-TypeScript · Rust · Java · Svelte
+### 텔레그램 봇 · LLM 도구 · 마인크래프트 서버 플러그인
+
+대전에서 개발합니다
+
+[![Website](https://img.shields.io/badge/yldst.dev-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://yldst.dev)
+[![GitHub](https://img.shields.io/badge/yldst--dev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yldst-dev)
+
+</div>
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+**Web**
+
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Svelte](https://img.shields.io/badge/SvelteKit-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Radix UI](https://img.shields.io/badge/Radix%20UI-161618?style=for-the-badge&logo=radixui&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+
+**Runtime & Desktop**
+
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
+![Tokio](https://img.shields.io/badge/Tokio-463C8C?style=for-the-badge&logo=rust&logoColor=white)
+![Dioxus](https://img.shields.io/badge/Dioxus-0075C4?style=for-the-badge&logo=rust&logoColor=white)
+
+**Data & Infra**
+
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+**LLM & Bot**
+
+![OpenRouter](https://img.shields.io/badge/OpenRouter-6566F1?style=for-the-badge&logo=openai&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram%20Bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+
+**Minecraft**
+
+![Paper](https://img.shields.io/badge/Paper-1F4B99?style=for-the-badge&logo=minecraft&logoColor=white)
+![Fabric](https://img.shields.io/badge/Fabric-DBD0B4?style=for-the-badge&logo=minecraft&logoColor=black)
+![NeoForge](https://img.shields.io/badge/NeoForge-D2691E?style=for-the-badge&logo=minecraft&logoColor=white)
+
+</div>
+
+---
+
+## GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=yldst-dev&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=8B949E&icon_color=58A6FF" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yldst-dev&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=8B949E" alt="Top languages" />
+
+<img height="165" src="https://streak-stats.demolab.com?user=yldst-dev&hide_border=true&background=00000000&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E" alt="Streak" />
+
+</div>
+
+---
 
 ## 주요 프로젝트
 
@@ -30,4 +103,8 @@ Dioxus용 UI 컴포넌트 모음. 버튼과 입력 필드, 선택 컨트롤, 모
 
 ---
 
-나머지 작업물은 [Repositories](https://github.com/yldst-dev?tab=repositories) 탭에 있습니다.
+<div align="center">
+
+나머지 작업물은 [Repositories](https://github.com/yldst-dev?tab=repositories) 탭에 있습니다
+
+</div>
