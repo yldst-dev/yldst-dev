@@ -13,7 +13,8 @@
 
 ## Stack
 
-<table width="100%">
+<div align="center">
+<table>
 <tr>
 <td align="right" width="130"><sub><b>Languages</b></sub></td>
 <td>
@@ -76,6 +77,7 @@
 </td>
 </tr>
 </table>
+</div>
 
 <br>
 
