@@ -13,7 +13,7 @@
 
 ## Stack
 
-<table>
+<table width="100%">
 <tr>
 <td align="right" width="130"><sub><b>Languages</b></sub></td>
 <td>
@@ -69,9 +69,9 @@
 <td>
 
 ![Telegram](https://img.shields.io/badge/Telegram%20Bot-30363D?style=flat-square&logo=telegram&logoColor=white)
-![Paper](https://img.shields.io/badge/Paper-30363D?style=flat-square&logo=minecraft&logoColor=white)
-![Fabric](https://img.shields.io/badge/Fabric-30363D?style=flat-square&logo=minecraft&logoColor=white)
-![NeoForge](https://img.shields.io/badge/NeoForge-30363D?style=flat-square&logo=minecraft&logoColor=white)
+![Paper](https://img.shields.io/badge/Paper-30363D?style=flat-square)
+![Fabric](https://img.shields.io/badge/Fabric-30363D?style=flat-square)
+![NeoForge](https://img.shields.io/badge/NeoForge-30363D?style=flat-square)
 
 </td>
 </tr>
@@ -81,7 +81,7 @@
 
 ## Projects
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
@@ -150,6 +150,7 @@ Dioxus용 UI 컴포넌트 모음. 버튼과 입력, 모달, 드로어, 토스트
 
 ## Activity
 
+<div align="center">
 <table>
 <tr>
 <td>
@@ -180,3 +181,4 @@ Dioxus용 UI 컴포넌트 모음. 버튼과 입력, 모달, 드로어, 토스트
 </td>
 </tr>
 </table>
+</div>
