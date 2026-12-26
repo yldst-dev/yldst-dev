@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="236" viewBox="0 0 412 236" fill="none" role="img" aria-label="주력 언어와 기술 스택">
+  <style>
+    .heading { font-family: -apple-system, BlinkMacSystemFont, 'Pretendard Variable', 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif; font-size: 13px; font-weight: 600; font-variant-numeric: proportional-nums; }
+    .sub { font-family: -apple-system, BlinkMacSystemFont, 'Pretendard Variable', 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif; font-size: 12px; font-weight: 500; font-variant-numeric: proportional-nums; }
+    .item { font-family: -apple-system, BlinkMacSystemFont, 'Pretendard Variable', 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif; font-size: 12.5px; font-weight: 500; font-variant-numeric: proportional-nums; }
+    .pct { font-family: -apple-system, BlinkMacSystemFont, 'Pretendard Variable', 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif; font-size: 12.5px; font-weight: 600; letter-spacing: -0.025em; font-variant-numeric: proportional-nums; }
+    .stackLabel { font-family: -apple-system, BlinkMacSystemFont, 'Pretendard Variable', 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif; font-size: 12px; font-weight: 600; font-variant-numeric: proportional-nums; }
+    .stackVal { font-family: -apple-system, BlinkMacSystemFont, 'Pretendard Variable', 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif; font-size: 12px; font-weight: 400; font-variant-numeric: proportional-nums; }
+  </style>
+  <defs>
+    <clipPath id="lang-bar-clip-dark">
+      <rect x="28" y="55" width="356" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <rect x="4.5" y="5.5" width="403" height="225" rx="19.5" fill="#14171F" stroke="#2A2F3D" stroke-width="1"/>
+  <text x="28" y="39" fill="#9AA2B3" class="heading">주력 언어</text>
+  <text x="384" y="39" text-anchor="end" fill="#747D90" class="sub">공개 저장소 기준</text>
+  <rect x="28" y="55" width="356" height="10" rx="5" fill="#202531"/>
+  <g clip-path="url(#lang-bar-clip-dark)">
+    <rect x="28" y="55" width="112" height="10" fill="#5B9BFF"/>
+    <rect x="142" y="55" width="83" height="10" fill="#DCE2F0"/>
+    <rect x="227" y="55" width="55" height="10" fill="#4EC2AE"/>
+    <rect x="284" y="55" width="39" height="10" fill="#DEB056"/>
+    <rect x="325" y="55" width="26" height="10" fill="#7E889E"/>
+    <rect x="353" y="55" width="31" height="10" fill="#3B4254"/>
+  </g>
+  <circle cx="32" cy="87" r="4" fill="#5B9BFF"/>
+  <text x="43" y="91" fill="#F2F4F8" class="item">Rust</text>
+  <text x="190" y="91" text-anchor="end" fill="#9AA2B3" class="pct">32.3%</text>
+  <circle cx="222" cy="87" r="4" fill="#DCE2F0"/>
+  <text x="233" y="91" fill="#F2F4F8" class="item">TypeScript</text>
+  <text x="384" y="91" text-anchor="end" fill="#9AA2B3" class="pct">24.0%</text>
+  <circle cx="32" cy="111" r="4" fill="#4EC2AE"/>
+  <text x="43" y="115" fill="#F2F4F8" class="item">Java</text>
+  <text x="190" y="115" text-anchor="end" fill="#9AA2B3" class="pct">16.0%</text>
+  <circle cx="222" cy="111" r="4" fill="#DEB056"/>
+  <text x="233" y="115" fill="#F2F4F8" class="item">Go</text>
+  <text x="384" y="115" text-anchor="end" fill="#9AA2B3" class="pct">11.2%</text>
+  <circle cx="32" cy="135" r="4" fill="#7E889E"/>
+  <text x="43" y="139" fill="#F2F4F8" class="item">Kotlin</text>
+  <text x="190" y="139" text-anchor="end" fill="#9AA2B3" class="pct">7.6%</text>
+  <circle cx="222" cy="135" r="4" fill="#3B4254"/>
+  <text x="233" y="139" fill="#F2F4F8" class="item">기타</text>
+  <text x="384" y="139" text-anchor="end" fill="#9AA2B3" class="pct">8.9%</text>
+  <line x1="28" y1="159" x2="384" y2="159" stroke="#2A2F3D" stroke-width="1"/>
+  <text x="28" y="185" fill="#9AA2B3" class="stackLabel">앱과 웹</text>
+  <text x="100" y="185" fill="#F2F4F8" class="stackVal">GPUI, React, Next.js, Base UI, Electron</text>
+  <text x="28" y="208" fill="#9AA2B3" class="stackLabel">도구와 AI</text>
+  <text x="100" y="208" fill="#F2F4F8" class="stackVal">Tokio, SQLite, Cloudflare, OpenRouter, Claude</text>
+</svg>

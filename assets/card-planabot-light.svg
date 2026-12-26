@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="168" viewBox="0 0 412 168" fill="none" role="img" aria-label="planabot">
+  <style>
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'Pretendard Variable', 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif; font-size: 17.5px; font-weight: 700; letter-spacing: -0.025em; font-variant-numeric: proportional-nums; }
+    .desc { font-family: -apple-system, BlinkMacSystemFont, 'Pretendard Variable', 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif; font-size: 13.5px; font-weight: 400; font-variant-numeric: proportional-nums; }
+    .meta { font-family: -apple-system, BlinkMacSystemFont, 'Pretendard Variable', 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif; font-size: 12px; font-weight: 500; font-variant-numeric: proportional-nums; }
+  </style>
+  <rect x="4.5" y="5.5" width="403" height="157" rx="19.5" fill="#F6F7FA" stroke="#DFE2EA" stroke-width="1"/>
+  <text x="28" y="44" fill="#11131A" class="title">planabot</text>
+  <path d="M375 40L383 32M376.5 32H383V38.5" stroke="#7F8696" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="28" y="77" fill="#5C6270" class="desc">링크 추적 인자를 정리하고 일정과 장기 기억을</text>
+  <text x="28" y="99" fill="#5C6270" class="desc">함께 다루는 Rust와 TypeScript 텔레그램 봇</text>
+  <circle cx="32" cy="131.5" r="4" fill="#2F9485"/>
+  <text x="43" y="136" fill="#7F8696" class="meta">Rust, TypeScript, OpenRouter</text>
+  <g transform="translate(362, 126)">
+    <path d="M5.5 0.9L6.95 3.84L10.2 4.31L7.85 6.6L8.4 9.83L5.5 8.31L2.6 9.83L3.15 6.6L0.8 4.31L4.05 3.84L5.5 0.9Z" fill="#7F8696"/>
+  </g>
+  <text x="384" y="136" text-anchor="end" fill="#5C6270" class="meta">4</text>
+</svg>
