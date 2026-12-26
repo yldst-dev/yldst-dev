@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="134" height="44" viewBox="0 0 134 44" fill="none" role="img" aria-label="Pixframe">
-  <style>
-    .label { font-family: -apple-system, BlinkMacSystemFont, 'Pretendard Variable', 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif; font-size: 14px; font-weight: 600; font-variant-numeric: proportional-nums; }
-  </style>
-  <rect x="0.5" y="0.5" width="133" height="43" rx="21.5" fill="#14171F" stroke="#2A2F3D" stroke-width="1"/>
-  <text x="59" y="27" text-anchor="middle" fill="#F2F4F8" class="label">Pixframe</text>
-  <path d="M107 25.5L114 18.5M108.5 18.5H114V24" stroke="#9AA2B3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
