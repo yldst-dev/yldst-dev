@@ -26,7 +26,7 @@
   </g>
   <circle cx="32" cy="87" r="4" fill="#5B9BFF"/>
   <text x="43" y="91" fill="#F2F4F8" class="item">Rust</text>
-  <text x="190" y="91" text-anchor="end" fill="#9AA2B3" class="pct">32.3%</text>
+  <text x="190" y="91" text-anchor="end" fill="#9AA2B3" class="pct">32.2%</text>
   <circle cx="222" cy="87" r="4" fill="#DCE2F0"/>
   <text x="233" y="91" fill="#F2F4F8" class="item">TypeScript</text>
   <text x="384" y="91" text-anchor="end" fill="#9AA2B3" class="pct">24.0%</text>
@@ -41,7 +41,7 @@
   <text x="190" y="139" text-anchor="end" fill="#9AA2B3" class="pct">7.6%</text>
   <circle cx="222" cy="135" r="4" fill="#3B4254"/>
   <text x="233" y="139" fill="#F2F4F8" class="item">기타</text>
-  <text x="384" y="139" text-anchor="end" fill="#9AA2B3" class="pct">8.9%</text>
+  <text x="384" y="139" text-anchor="end" fill="#9AA2B3" class="pct">9.0%</text>
   <line x1="28" y1="159" x2="384" y2="159" stroke="#2A2F3D" stroke-width="1"/>
   <text x="28" y="185" fill="#9AA2B3" class="stackLabel">앱과 웹</text>
   <text x="100" y="185" fill="#F2F4F8" class="stackVal">GPUI, React, Next.js, Base UI, Electron</text>
