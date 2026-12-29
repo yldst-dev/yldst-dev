@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="126" height="44" viewBox="0 0 126 44" fill="none" role="img" aria-label="Pixframe">
+<svg xmlns="http://www.w3.org/2000/svg" width="143" height="44" viewBox="0 0 143 44" fill="none" role="img" aria-label="Cove Design">
   <style>
     .label { font-family: -apple-system, BlinkMacSystemFont, 'Pretendard Variable', 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif; font-size: 14px; font-weight: 600; font-variant-numeric: proportional-nums; }
   </style>
-  <rect x="0.5" y="0.5" width="125" height="43" rx="21.5" fill="#F6F7FA" stroke="#DFE2EA" stroke-width="1"/>
-  <text x="55" y="27" text-anchor="middle" fill="#11131A" class="label">Pixframe</text>
-  <path d="M99 25.5L106 18.5M100.5 18.5H106V24" stroke="#5C6270" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="0.5" y="0.5" width="142" height="43" rx="21.5" fill="#F6F7FA" stroke="#DFE2EA" stroke-width="1"/>
+  <text x="64" y="27" text-anchor="middle" fill="#11131A" class="label">Cove Design</text>
+  <path d="M116 25.5L123 18.5M117.5 18.5H123V24" stroke="#5C6270" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
