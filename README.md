@@ -9,6 +9,11 @@
 <a href="https://cove.design.yldst.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-4-light.svg"><img alt="Cove Design" src="./assets/pill-4-light.svg" height="44"></picture></a>
 </p>
 
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills-label-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/skills-label-light.svg"><img alt="만든 스킬" src="./assets/skills-label-light.svg" height="44"></picture>
+<a href="https://github.com/yldst-dev/design-pro"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/skill-1-light.svg"><img alt="design-pro" src="./assets/skill-1-light.svg" height="44"></picture></a>
+</p>
+
 </div>
 
 ### 주요 프로젝트

@@ -73,6 +73,8 @@ const REPO_LABEL_DISPLAY = {
   hentaichan: "HentaiChan",
 };
 
+const SKILL_REPOS = ["design-pro"];
+
 const NON_CORE_LANGS = new Set(["CSS", "HTML", "SCSS", "Dockerfile", "Makefile", "Shell", "Nix", "Batchfile"]);
 
 const OVERVIEW_QUERY = `
@@ -510,6 +512,26 @@ function buildActionPills(profile) {
   }));
 }
 
+function buildSkillPills(profile) {
+  const repoByName = new Map(
+    profile.repositories
+      .filter((repo) => !repo.isArchived)
+      .map((repo) => [repo.name.toLowerCase(), repo])
+  );
+
+  return SKILL_REPOS.map((name, idx) => {
+    const repo = repoByName.get(name.toLowerCase());
+    const label = repo ? repo.name : name;
+    return {
+      label,
+      url: repo ? repo.url : `https://github.com/${profile.owner}/${name}`,
+      primary: false,
+      slot: idx + 1,
+      width: Math.max(126, Math.round(measureUnits(label) * 14 + 62)),
+    };
+  });
+}
+
 function summarizeProfile(profile) {
   const calendar = profile.contributionsCollection.contributionCalendar;
   const weeks = calendar.weeks;
@@ -641,6 +663,7 @@ function summarizeProfile(profile) {
     recentLanguages: recentLangSet.length ? recentLangSet : languages.slice(0, 5).map((l) => l.name),
     topTopics,
     actionPills: buildActionPills(profile),
+    skillPills: buildSkillPills(profile),
     featuredCards,
     recentOtherRepos,
   };
@@ -685,6 +708,17 @@ function renderActionPill(pill, themeName) {
   <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="21.5" fill="${fill}" stroke="${stroke}" stroke-width="1"/>
   <text x="${labelX}" y="27" text-anchor="middle" fill="${textColor}" class="label">${escapeXml(pill.label)}</text>
   <path d="M${arrowX} 25.5L${arrowX + 7} 18.5M${arrowX + 1.5} 18.5H${arrowX + 7}V24" stroke="${arrowColor}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+`;
+}
+
+function renderSkillsLabel(themeName) {
+  const theme = THEMES[themeName];
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="62" height="44" viewBox="0 0 62 44" fill="none" role="img" aria-label="만든 스킬">
+  <style>
+    .label { font-family: ${FONT_STACK}; font-size: 12.5px; font-weight: 600; font-variant-numeric: proportional-nums; }
+  </style>
+  <text x="2" y="26.5" fill="${theme.subtle}" class="label">만든 스킬</text>
 </svg>
 `;
 }
@@ -857,6 +891,17 @@ function renderReadme(summary) {
     )
     .join("\n");
 
+  const skillPillsHtml = summary.skillPills
+    .map(
+      (pill) =>
+        `<a href="${escapeXml(pill.url)}"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-${pill.slot}-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/skill-${pill.slot}-light.svg"><img alt="${escapeXml(pill.label)}" src="./assets/skill-${pill.slot}-light.svg" height="44"></picture></a>`
+    )
+    .join("\n");
+
+  const skillSectionHtml = summary.skillPills.length
+    ? `\n<p align="center">\n<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills-label-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/skills-label-light.svg"><img alt="만든 스킬" src="./assets/skills-label-light.svg" height="44"></picture>\n${skillPillsHtml}\n</p>\n`
+    : "";
+
   const cardsHtml = summary.featuredCards
     .map(
       (card) =>
@@ -877,7 +922,7 @@ function renderReadme(summary) {
 <p align="center">
 ${pillHtml}
 </p>
-
+${skillSectionHtml}
 </div>
 
 ### 주요 프로젝트
@@ -1005,10 +1050,19 @@ function runSelfTest() {
   if (summary.actionPills[3].label !== "HentaiChan") {
     throw new Error("Mapped action pill label mismatch");
   }
+  if (summary.skillPills.length !== SKILL_REPOS.length || summary.skillPills[0].label !== "design-pro") {
+    throw new Error("Skill pill generation mismatch");
+  }
 
   for (const themeName of ["light", "dark"]) {
     for (const pill of summary.actionPills) {
       assertCleanSvg(`pill-${pill.slot}-${themeName}`, renderActionPill(pill, themeName));
+    }
+    if (summary.skillPills.length) {
+      assertCleanSvg(`skills-label-${themeName}`, renderSkillsLabel(themeName));
+      for (const pill of summary.skillPills) {
+        assertCleanSvg(`skill-${pill.slot}-${themeName}`, renderActionPill(pill, themeName));
+      }
     }
     for (const card of summary.featuredCards) {
       assertCleanSvg(`card-${card.slot}-${themeName}`, renderProjectCard(card, themeName));
@@ -1018,7 +1072,13 @@ function runSelfTest() {
   }
 
   const readme = renderReadme(summary);
-  if (!readme.includes("card-1-dark.svg") || !readme.includes("pill-1-dark.svg") || !readme.includes("pill-4-dark.svg")) {
+  if (
+    !readme.includes("card-1-dark.svg") ||
+    !readme.includes("pill-1-dark.svg") ||
+    !readme.includes("pill-4-dark.svg") ||
+    !readme.includes("skills-label-dark.svg") ||
+    !readme.includes("skill-1-dark.svg")
+  ) {
     throw new Error("README template assertion failed");
   }
 
@@ -1041,6 +1101,12 @@ async function main() {
   for (const themeName of ["light", "dark"]) {
     for (const pill of summary.actionPills) {
       outputs.push([`pill-${pill.slot}-${themeName}.svg`, renderActionPill(pill, themeName)]);
+    }
+    if (summary.skillPills.length) {
+      outputs.push([`skills-label-${themeName}.svg`, renderSkillsLabel(themeName)]);
+      for (const pill of summary.skillPills) {
+        outputs.push([`skill-${pill.slot}-${themeName}.svg`, renderActionPill(pill, themeName)]);
+      }
     }
     for (const card of summary.featuredCards) {
       outputs.push([`card-${card.slot}-${themeName}.svg`, renderProjectCard(card, themeName)]);
