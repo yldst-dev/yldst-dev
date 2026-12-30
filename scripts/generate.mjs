@@ -69,6 +69,10 @@ const TOPIC_DISPLAY = {
   "cross-platform": "Cross-platform",
 };
 
+const REPO_LABEL_DISPLAY = {
+  hentaichan: "HentaiChan",
+};
+
 const NON_CORE_LANGS = new Set(["CSS", "HTML", "SCSS", "Dockerfile", "Makefile", "Shell", "Nix", "Batchfile"]);
 
 const OVERVIEW_QUERY = `
@@ -310,6 +314,10 @@ function normalizeUrl(rawUrl) {
 }
 
 function formatRepoLabel(name) {
+  const mapped = REPO_LABEL_DISPLAY[name.toLowerCase()];
+  if (mapped) {
+    return mapped;
+  }
   if (/[A-Z]/.test(name)) {
     return name;
   }
@@ -471,7 +479,7 @@ function buildActionPills(profile) {
   });
 
   for (const repo of customLiveRepos) {
-    if (pills.length >= 3) {
+    if (pills.length >= 4) {
       break;
     }
     const url = normalizeUrl(repo.homepageUrl);
@@ -972,6 +980,18 @@ function runSelfTest() {
         languages: { edges: [{ size: 2000, node: { name: "Rust" } }] },
         repositoryTopics: { nodes: [{ topic: { name: "desktop-app" } }] },
       },
+      {
+        name: "hentaichan",
+        description: "Cross-platform viewer",
+        url: "https://github.com/sample-owner/hentaichan",
+        homepageUrl: "https://third.example.dev",
+        stargazerCount: 1,
+        isArchived: false,
+        pushedAt: "2026-12-24T00:00:00Z",
+        primaryLanguage: { name: "Kotlin" },
+        languages: { edges: [{ size: 1500, node: { name: "Kotlin" } }] },
+        repositoryTopics: { nodes: [{ topic: { name: "cross-platform" } }] },
+      },
     ],
   };
 
@@ -979,8 +999,11 @@ function runSelfTest() {
   if (summary.featuredCards[0].line1.includes("\u00b7") || summary.featuredCards[0].line2.includes("English")) {
     throw new Error("Bilingual middot strip test failed");
   }
-  if (summary.actionPills.length !== 3) {
+  if (summary.actionPills.length !== 4) {
     throw new Error("Action pill generation count mismatch");
+  }
+  if (summary.actionPills[3].label !== "HentaiChan") {
+    throw new Error("Mapped action pill label mismatch");
   }
 
   for (const themeName of ["light", "dark"]) {
@@ -995,7 +1018,7 @@ function runSelfTest() {
   }
 
   const readme = renderReadme(summary);
-  if (!readme.includes("card-1-dark.svg") || !readme.includes("pill-1-dark.svg")) {
+  if (!readme.includes("card-1-dark.svg") || !readme.includes("pill-1-dark.svg") || !readme.includes("pill-4-dark.svg")) {
     throw new Error("README template assertion failed");
   }
 
