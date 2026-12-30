@@ -872,7 +872,7 @@ function renderReadme(summary) {
 
   return `<div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.png"><img alt="YLDST 작고 단단한 도구를 직접 만들고 다듬습니다" src="./assets/hero-light.png" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.png"><img alt="YLDST 작고 단단한 도구를 AI와 만들고 다듬습니다" src="./assets/hero-light.png" width="100%"></picture>
 
 <p align="center">
 ${pillHtml}
