@@ -73,7 +73,7 @@ const REPO_LABEL_DISPLAY = {
   hentaichan: "HentaiChan",
 };
 
-const SKILL_REPOS = ["design-pro"];
+const SKILL_REPOS = ["design-pro", "dsh-tools"];
 
 const NON_CORE_LANGS = new Set(["CSS", "HTML", "SCSS", "Dockerfile", "Makefile", "Shell", "Nix", "Batchfile"]);
 
@@ -1050,7 +1050,11 @@ function runSelfTest() {
   if (summary.actionPills[3].label !== "HentaiChan") {
     throw new Error("Mapped action pill label mismatch");
   }
-  if (summary.skillPills.length !== SKILL_REPOS.length || summary.skillPills[0].label !== "design-pro") {
+  if (
+    summary.skillPills.length !== SKILL_REPOS.length ||
+    summary.skillPills[0].label !== "design-pro" ||
+    summary.skillPills[1].label !== "dsh-tools"
+  ) {
     throw new Error("Skill pill generation mismatch");
   }
 
@@ -1077,7 +1081,8 @@ function runSelfTest() {
     !readme.includes("pill-1-dark.svg") ||
     !readme.includes("pill-4-dark.svg") ||
     !readme.includes("skills-label-dark.svg") ||
-    !readme.includes("skill-1-dark.svg")
+    !readme.includes("skill-1-dark.svg") ||
+    !readme.includes("skill-2-dark.svg")
   ) {
     throw new Error("README template assertion failed");
   }
