@@ -191,7 +191,8 @@
   <rect x="370.5" y="131" width="11" height="11" rx="3" fill="#C6DCFC"/>
   <rect x="370.5" y="145" width="11" height="11" rx="3" fill="#89B7FA"/>
   <rect x="370.5" y="159" width="11" height="11" rx="3" fill="#C6DCFC"/>
-  <text x="28" y="216" fill="#7F8696" class="tiny">2026년 12월 31일 기준</text>
+  <rect x="370.5" y="173" width="11" height="11" rx="3" fill="#E7EAF1"/>
+  <text x="28" y="216" fill="#7F8696" class="tiny">2027년 1월 1일 기준</text>
   <text x="291" y="216" text-anchor="end" fill="#7F8696" class="tiny">적음</text>
   <rect x="298" y="208" width="8" height="8" rx="2" fill="#E7EAF1"/>
   <rect x="309" y="208" width="8" height="8" rx="2" fill="#C6DCFC"/>
